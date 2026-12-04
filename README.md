@@ -15,16 +15,15 @@ This project implements the algorithm from the Scratchapixel lesson [Monte Carlo
 
 | Parameter | Default | Description |
 |---|---:|---|
-| `photons` | 100000 | Number of photon packets per simulation |
+| `photons` | 100000 | Number of photon per simulation |
 | `width` | 512 | Detector width in pixels |
 | `height` | 512 | Detector height in pixels |
-| `sigma_a` | 1.0 | Absorption coefficient $\sigma_a$ |
-| `sigma_s` | 1.0 | Scattering coefficient $\sigma_s$ |
-| `g` | 0.75 | Scattering anisotropy, $-1 < g < 1$ ($0$ = isotropic) |
+| `sigma_a` | 1.0 | Absorption coefficient |
+| `sigma_s` | 1.0 | Scattering coefficient |
+| `g` | 0.75 | Scattering anisotropy |
 | `detector_size` | 1.0 | Physical width and height of the detector |
-| `roulette_threshold` | 0.001 | Photon weight threshold below which Russian roulette is applied |
-| `roulette_survival` | 0.1 | Survival probability in Russian roulette |
-
+| `roulette_threshold` | 0.001 | Photon weight threshold |
+| `roulette_survival` | 0.1 | Survival probability |
 
 
 ## Multiple Simulation Passes
