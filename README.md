@@ -4,13 +4,12 @@ This project implements the algorithm from the Scratchapixel lesson [Monte Carlo
 
 ![Transmitted photons for different slab thicknesses](assets/thickness_grid.png)
 
-## What was done
+## Implementation
 
-* Built a Monte Carlo photon transport simulation implementing core physics concepts including Beer-Lambert free path sampling, Henyey-Greenstein scattering, absorption weighting, and Russian roulette for efficiency.
-
-* Optimized performance by vectorizing the simulation using NumPy arrays.
-
-* Ran experiments to test how increasing slab thickness affects light transmission.
+- Implemented a Monte Carlo photon transport model from scratch, incorporating Beer–Lambert attenuation, free-path sampling, Henyey–Greenstein scattering, and absorption.
+- Vectorized the simulation using NumPy to improve computational efficiency.
+- Conducted numerical experiments to investigate the effect of slab thickness on photon transmission.
+- Visualized photon transmission patterns across different slab thicknesses.
 
 ## Configuration
 
