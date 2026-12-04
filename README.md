@@ -36,7 +36,7 @@ The standard deviation of statistical noise decreases as $\frac{1}{M}$. For exam
 
 ![Progressive refinement](assets/passes_grid.png)
 
-:exclamation: The images above use a logarithmic colour scale to make the scattered photon distribution visible. For $\sigma_t = 2$ and $d = 0.1$, the Beer–Lambert law gives an unscattered fraction of $e^{-\sigma_t d} \approx 82\%$. These photons keep their direction and strike the central detector pixel, which therefore dominates the image. On a linear scale, the scattered photons would be nearly invisible.
+:exclamation: The images above use a logarithmic colour scale to make the scattered photon distribution visible. For $\sigma_t = 2$ and $d = 0.1$, the Beer–Lambert law gives an unscattered fraction of $e^{-\sigma_t d} \approx 82\%$. These photons keep their direction and strike the central detector pixel, which therefore dominates the image.
 
 ## Results
 
