@@ -6,12 +6,11 @@ This project implements the algorithm from the Scratchapixel lesson [Monte Carlo
 
 ## What was done
 
-1. **Implemented the lesson's algorithm**: free path sampling, photon weights, Russian roulette, Henyey–Greenstein scattering (see [Algorithm](#algorithm)).
-2. **Reimplemented in Python using NumPy arrays** Instead of a loop over photons, all photons are traced simultaneously using NumPy arrays. Photons that escape the slab are terminated by Russian roulette.
-3. **Reproduced the lesson's experiments:**
-   - spatial distribution of transmitted photon weights,
-   - increasing values of $d$ (the thickness of the slab) from $0$ to $2$ (`plot_thickness.py`),
-   - multiple simulation passes: averaging the results of Monte Carlo approximations (`plot_passes.py`).
+* Built a Monte Carlo photon transport simulation implementing core physics concepts including Beer-Lambert free path sampling, Henyey-Greenstein scattering, absorption weighting, and Russian roulette for efficiency.
+
+* Optimized performance by vectorizing the simulation using NumPy arrays.
+
+* Ran experiments to test how increasing slab thickness affects light transmission.
 
 ## Configuration
 
