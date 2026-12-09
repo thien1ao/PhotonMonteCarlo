@@ -41,7 +41,7 @@ The standard deviation of the noise decreases proportionally to $\frac{1}{\sqrt{
 
 ![Progressive refinement](assets/passes_grid.png)
 
-Note that the images above use a logarithmic color scale to make the scattered photon distribution visible. For $\sigma_t$ = 2 and d = 0.1 , the Beer–Lambert law gives an unscattered fraction of $e^{-\sigma_t d} ≈ 82. These photons retain their original direction and reach the central detector pixel, which therefore dominates the image.
+Note that the images above use a logarithmic color scale to make the scattered photon distribution visible. For $\sigma_t$ = 2 and d = 0.1 , the Beer–Lambert law gives an unscattered fraction of $e^{-\sigma_t d}$ ≈ 82. These photons retain their original direction and reach the central detector pixel, which therefore dominates the image.
 
 ## Results
 
