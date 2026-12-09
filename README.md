@@ -51,3 +51,4 @@ The standard deviation of the noise decreases proportionally to $\frac{1}{\sqrt{
 | 0.1 | 0.897 | 0.005 | 0.098 |
 | 1.0 | 0.305 | 0.018 | 0.677 |
 | 2.0 | 0.084 | 0.019 | 0.897 |
+
