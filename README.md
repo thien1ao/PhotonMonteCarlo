@@ -1,6 +1,6 @@
-# Monte Carlo Simulation of Photon Transport
-
 ![Title](Images/Title.png)
+
+# Monte Carlo Simulation of Photon Transport
 
 This repository contains an implementation of the algorithm presented in the Scratchapixel lesson [Monte Carlo Simulation](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/monte-carlo-methods-in-practice/monte-carlo-simulation.html).
 
@@ -8,10 +8,10 @@ Note that this README provides only a brief overview of the main steps, while a 
 
 ## Key Features
 
--Implemented the Monte Carlo simulation with free path sampling, photon weights, Russian roulette and Henyey–Greenstein scattering.
--Vectorized the simulation with NumPy.
--Recreated the experiment showing the influence of slab thickness.
--Visualized the results using Matplotlib.
+- Implemented the Monte Carlo simulation with free path sampling, photon weights, Russian roulette and Henyey–Greenstein scattering.
+- Vectorized the simulation with NumPy.
+- Recreated the experiment showing the influence of slab thickness.
+- Visualized the results using Matplotlib.
 
 ## Base Configuration
 | Parameter | Default | Description |
@@ -37,11 +37,11 @@ $$
 I_{\text{average}} = \frac{1}{M}\sum_{k=1}^{M} I_k
 $$
 
-The standard deviation of the noise decreases proportionally to (1/\sqrt{M}). For example, averaging 16 independent passes reduces the noise by a factor of 4 compared to a single pass with the same number of photons.
+The standard deviation of the noise decreases proportionally to $\frac{1}{\sqrt{M}}$. For example, averaging 16 independent passes reduces the noise by a factor of 4 compared to a single pass with the same number of photons.
 
 ![Progressive refinement](assets/passes_grid.png)
 
-Note that the images above use a logarithmic color scale to make the scattered photon distribution visible. For σ t = 2 and d = 0.1 , the Beer–Lambert law gives an unscattered fraction of e − σ t d ≈ 82. These photons retain their original direction and reach the central detector pixel, which therefore dominates the image.
+Note that the images above use a logarithmic color scale to make the scattered photon distribution visible. For $\sigma_t$ = 2 and d = 0.1 , the Beer–Lambert law gives an unscattered fraction of $e^{-\sigma_t d} ≈ 82. These photons retain their original direction and reach the central detector pixel, which therefore dominates the image.
 
 ## Results
 
