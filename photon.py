@@ -1,6 +1,7 @@
 import numpy as np
 from config import Result
 
+
 def sample_cos_theta(g, n, rng):
     ksi = rng.random(n)
     if g == 0:
@@ -14,7 +15,6 @@ def sample_cos_theta(g, n, rng):
 def scatter(mu, g, rng):
     mu_x, mu_y, mu_z = mu[:, 0], mu[:, 1], mu[:, 2]
     n = mu.shape[0]
-
     cos_theta = sample_cos_theta(g, n, rng)
     sin_theta = np.sqrt(1.0 - cos_theta**2)
     phi = rng.uniform(0.0, 2.0 * np.pi, n)
@@ -61,6 +61,7 @@ def scatter(mu, g, rng):
 
     return mu_new
 
+
 def distance_to_boundary(p, mu, thickness):
     z = p[:, 2]
     mu_z = mu[:, 2]
@@ -73,6 +74,7 @@ def distance_to_boundary(p, mu, thickness):
     dist[backward] = -z[backward] / mu_z[backward]
 
     return dist
+
 
 def record_detector(image, positions, weights, detector_size):
     height, width = image.shape
@@ -90,7 +92,7 @@ def simulate(thickness, config, rng):
         raise ValueError("Photon count must be positive")
 
     if not -1.0 < config.g < 1.0:
-        raise ValueError("Anisotropy must lie between -1 and 1")
+        raise ValueError("Anisotropy lies between -1 and 1")
 
     if config.sigma_a < 0 or config.sigma_s < 0:
         raise ValueError("Coefficients must be nonnegative")
