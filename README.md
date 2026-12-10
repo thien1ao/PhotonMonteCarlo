@@ -1,6 +1,6 @@
-![Title](Images/Title.png)
-
 # Monte Carlo Simulation of Photon Transport
+
+![Title](Images/Title.png)
 
 This repository contains an implementation of the algorithm presented in the Scratchapixel lesson [Monte Carlo Simulation](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/monte-carlo-methods-in-practice/monte-carlo-simulation.html).
 
