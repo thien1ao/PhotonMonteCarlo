@@ -94,11 +94,3 @@ def plot_thickness(thicknesses=None, rows=3, cols=7):
     fig.suptitle(f"Transmitted photons on the detector ({config.photons:,} photons per thickness)")
 
     save(fig, "thickness_grid.png")
-
-
-if __name__ == "__main__":
-    which = sys.argv[1] if len(sys.argv) > 1 else "all"
-    if which in ("passes", "all"):
-        plot_passes()
-    if which in ("thickness", "all"):
-        plot_thickness()

@@ -84,6 +84,7 @@ def record_detector(image, positions, weights, detector_size):
 
     np.add.at(image, (pixel_positions[valid, 1], pixel_positions[valid, 0]), weights[valid])
 
+
 def simulate(thickness, config, rng):
     if thickness < 0:
         raise ValueError("Thickness must be nonnegative")
@@ -154,4 +155,3 @@ def simulate(thickness, config, rng):
         directions = scatter(directions, config.g, rng)
 
     return Result(image / config.photons, reflected_counter / config.photons, transmitted_counter / config.photons)
-
